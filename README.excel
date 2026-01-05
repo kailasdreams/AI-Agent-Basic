@@ -1,0 +1,24 @@
+	Agent Framework Comparison				
+Framework	Core Idea	Agent Structure	Best Use Case	Strengths	Limitations
+LangChain Agents	Tool-using LLM agents	Single or multi-agent with tools	Chatbots, RAG apps, workflow automation	Huge ecosystem, flexible tools	Can become complex, less opinionated
+Auto-GPT	Fully autonomous goal-driven agent	Single agent with memory & planning loop	Long-running autonomous tasks	High autonomy, minimal human input	Hard to control, expensive, unstable
+BabyAGI	Task decomposition loop	Single agent + task queue	Research, planning, idea expansion	Simple concept, educational	Not production-ready
+CrewAI	Role-based multi-agent collaboration	Multiple agents with defined roles	Team-style workflows (dev, research, writing)	Easy multi-agent orchestration	Less low-level control
+Microsoft AutoGen	Conversational multi-agent system	Agents talk to each other	Complex problem-solving, simulations	Strong agent-to-agent communication	Steeper learning curve
+Semantic Kernel (Agents)	Enterprise-grade agent orchestration	Agents + skills + planners	Business apps, enterprise automation	Strong structure, Microsoft ecosystem	More boilerplate
+Haystack Agents	Search & QA focused agents	Agent + tools (retrievers, readers)	Enterprise search, document QA	Excellent for RAG pipelines	Narrower scope
+OpenAI Swarm	Lightweight multi-agent coordination	Many simple agents	Fast experimentation, research	Simple, flexible, minimal overhead	Experimental, fewer abstractions
+MetaGPT	Software company simulation	Agents with job roles	Full software project generation	Strong SDLC modeling	Heavy, slower execution
+ReAct (Reason + Act)	Thought + action prompting pattern	Single agent reasoning loop	Tool-using reasoning tasks	Transparent reasoning, simple	Framework, not a full system
+Quick Selection Guide		Key Concept Differences (Very Short)			
+If you want to…	Choose	Framework vs Pattern			
+Build a chatbot with tools	LangChain Agents	Frameworks: LangChain, CrewAI, AutoGen			
+Run an autonomous AI worker	Auto-GPT	Patterns: ReAct			
+Learn agent task planning	BabyAGI	Autonomy Level			
+Simulate a team of experts	CrewAI / MetaGPT	High: Auto-GPT, MetaGPT			
+Build enterprise AI apps	Semantic Kernel	Medium: CrewAI, AutoGen			
+Do document search & QA	Haystack Agents	Low/Controlled: LangChain, ReAct			
+Coordinate many small agents	OpenAI Swarm	Production Readiness			
+Teach reasoning + tool use	ReAct	Production Readiness			
+Multi-agent conversations	AutoGen	Strong: LangChain, Semantic Kernel, Haystack			
+		Experimental: Auto-GPT, Swarm, BabyAGI			
